@@ -1,6 +1,6 @@
 # Example style.css
 
-* ### Catppuccin Mocha:
+* ### Catppuccin Mocha
 
 ```css
 .main-window {
